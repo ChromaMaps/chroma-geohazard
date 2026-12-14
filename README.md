@@ -6,7 +6,9 @@ Not to be confused with ChromaMaps (the field-mapping app in `chromamaps-app`).
 
 ## Use
 
-Open `index.html` in a browser. No build step.
+Live: https://chromamaps.github.io/chroma-geohazard/
+
+Or open `index.html` in a browser. No build step.
 
 ## Versions
 
